@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Orion.OS 🪐
 
-# Run and deploy your AI Studio app
+**Orion.OS** is an interactive, cinematic 3D planetary explorer built with React and Three.js. It allows users to study the Solar System through a highly polished, immersive head-up display (HUD) with real planetary textures and fluid camera dynamics.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
 
-View your app in AI Studio: https://ai.studio/apps/d9cf2471-7c8f-41a2-8860-f3a07c281d39
+- **Interactive 3D Planets:** High-quality planet meshes rendered using Three.js with accurate diffuse maps and atmospheric glows.
+- **Dynamic Orbital View:** Seamless camera transitions (powered by GSAP) from a cinematic data perspective to a fully controllable 360-degree orbital view.
+- **Complex Geometry:** Features custom rendering for Saturn's rings utilizing dual texture mapping (diffuse and alpha masks) for realistic transparency.
+- **Cinematic UI:** A sleek, glassmorphism-based dashboard displaying planetary telemetry, featuring deep space aesthetics and immersive typography. 
 
-## Run Locally
+## 🛠 Tech Stack
 
-**Prerequisites:**  Node.js
+- **Core:** React 18, TypeScript, Vite
+- **3D Rendering:** `three`, `@react-three/fiber`, `@react-three/drei`
+- **Post-Processing:** `@react-three/postprocessing` (Atmospheric Bloom)
+- **Animations:** `gsap` (GreenSock Animation Platform)
+- **Styling:** Tailwind CSS
 
+## ⚙️ Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+To run Orion.OS locally:
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+
+2. **Start the development server:**
+   ```bash
+   npm run dev
+
+## 🌌 Credits & Assets
+- **Textures:** Authentic planetary textures sourced from the open-source Three.js and WebGL community.
+- **Typography:** Utilizing Cinzel for dramatic headings and Rajdhani for precise data readouts (via Google Fonts).
