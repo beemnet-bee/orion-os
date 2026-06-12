@@ -1,0 +1,6 @@
+{
+  "name": "Orion.OS",
+  "description": "A 3D planetary explorer of the Solar System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
